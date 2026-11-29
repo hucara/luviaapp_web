@@ -23,7 +23,7 @@ example carried through all four steps, and ends inside the WOOP screen in Ritua
 | A5 | **WOOP for anxiety and hard conversations** | WOOP is not only for habits: using it for a difficult call, an exam, a doctor's visit. Honest limits. | woop for anxiety, mental contrasting anxiety |
 | A6 | **Why your WOOP didn't work: 6 common mistakes** | Reversed order, vague wish, external obstacle, plan with no cue, doing it in a rush, never revisiting. | woop not working, woop mistakes |
 | A8 | **WOOP for focus: a plan for the moment you reach for your phone** ✅ written | One focus wish carried through all four steps; inner obstacle is the itch to check. | woop for focus, how to stop getting distracted |
-| A7 | **WOOP vs SMART goals vs vision boards** | Comparison piece; SMART tells you the shape of a goal, WOOP tells you how to get there; vision boards' evidence problem. | woop vs smart goals, vision board science |
+| A7 | **WOOP vs SMART goals vs vision boards** ✅ written | Comparison piece; SMART tells you the shape of a goal, WOOP tells you how to get there; vision boards' evidence problem. | woop vs smart goals, vision board science |
 
 Hook for all: Rituals → WOOP (`/features/#rituals`); Luvia keeps past woops so A6 can say
 "reopen last week's woop and check which step was thin".
@@ -35,9 +35,9 @@ Hook for all: Rituals → WOOP (`/features/#rituals`); Luvia keeps past woops so
 | B1 | **How to meditate for the first time (a 5-minute version)** | Sit, timer, one anchor, expect wandering, come back. No lineage talk. Ten minutes a day has RCT evidence (Harvard Health / Br J Health Psychol 2024; JMIR 2023). | how to meditate for beginners, 5 minute meditation |
 | B2 | **When focusing on the breath makes it worse** | The core "techniques when breathing doesn't help" post. For anxiety, asthma, trauma, the breath is not a neutral anchor (Treleaven, trauma-sensitive mindfulness; Kristy Arbon's alternative anchors). Offer alternatives: feet/seat contact, sound, hands, counting, mantra, eyes-open soft gaze, walking. | meditation breath anxiety worse, meditate without focusing on breath |
 | B3 | **Counting meditation: the technique you can't get wrong** | Counting breaths 1–10 and restarting; counting backwards from 20 (exhale only); visualising each number drawn slowly; what to do when you lose count (that *is* the practice). | counting meditation, count backwards meditation |
-| B4 | **Noting: a word for every wandering** | Mahasi-style mental noting ("thinking", "planning", "itch"); ties to affect-labelling research (Torre & Lieberman 2018) so it also supports the mood tracker. | noting meditation technique, name it to tame it |
+| B4 | **Noting: a word for every wandering** ✅ written | Mahasi-style mental noting ("thinking", "planning", "itch"); ties to affect-labelling research (Torre & Lieberman 2018) so it also supports the mood tracker. | noting meditation technique, name it to tame it |
 | B5 | **Body scan in 8 minutes, no audio** | Feet-up sequence you can do with a silent timer; brief body scans reduce stress in studies; good for people who fall asleep in sitting practice. | body scan meditation script, short body scan |
-| B6 | **Mantra and phrase meditation for restless minds** | A silent syllable or short phrase on the out-breath; why a verbal anchor beats a sensory one for some people; loving-kindness phrases as a variant. | mantra meditation beginners, loving kindness phrases |
+| B6 | **Mantra and phrase meditation for restless minds** ✅ written as loving-kindness meditation | A silent syllable or short phrase on the out-breath; why a verbal anchor beats a sensory one for some people; loving-kindness phrases as a variant. | mantra meditation beginners, loving kindness phrases |
 | B7 | **Open awareness: when you're ready to drop the anchor** | Choiceless awareness; why it is not a day-one practice; how to know you're ready. | open awareness meditation, choiceless awareness |
 | B8 | **Visualisation meditation that doesn't turn into daydreaming** | Single static image (a candle, a number, a colour) held steady; contrast with outcome-fantasising, which links back to the WOOP post. | visualization meditation techniques |
 | B9 | **Walking and eyes-open meditation** | For people who cannot sit still or feel unsafe with eyes closed; pace, gaze, feet as anchor. | walking meditation how to, eyes open meditation |
@@ -57,7 +57,7 @@ timer with the bells off". B4 also links to the mood check-in.
 | C3 | **Three good things: what the gratitude research really shows** | Seligman's exercise; 2023 meta-analysis of 25 RCTs: real but modest; once a week may beat daily; specificity. Honest framing. | three good things exercise, gratitude journal science |
 | C4 | **Mood tracking without the streak** | Why streaks work for some and harm others; evidence on self-monitoring; what to look at monthly instead (the calendar view). | mood tracking benefits, mood tracker no streak |
 | C5 | **What a month of mood data can and can't tell you** | Reading patterns honestly; not diagnosis; when to take it to a professional. | mood patterns, mood tracker insights |
-| C6 | **Journaling prompts for bad days (that don't force positivity)** | 20 prompts; expressive writing (Pennebaker) vs toxic positivity. | journal prompts for anxiety, journal prompts bad day |
+| C6 | **Journaling prompts for bad days (that don't force positivity)** ✅ written | 20 prompts; expressive writing (Pennebaker) vs toxic positivity. | journal prompts for anxiety, journal prompts bad day |
 | C7 | **Privacy checklist for any journaling app** | On-device vs cloud, backups, account-free use, what "anonymised" actually means; checklist the reader can run on any app. | private journal app, journaling app privacy |
 
 Hook: Mood check-in, Journal, Calendar summary.
@@ -93,6 +93,7 @@ competitors named for the readers they suit.
 
 | # | Post | KW |
 |---|------|----|
+| F0 | **Do affirmations work? What the research actually says** ✅ written | do affirmations work, positive affirmations science |
 | F1 | **Why Luvia has no free tier** | Subscription pays for moderation; Luvia Pro is required, never "optional". | luvia price, luvia subscription |
 | F2 | **How moderation works in Kind Messages, step by step** | kind messages moderation |
 | F3 | **What Luvia does not do (and why)** | No AI therapist, no social feed, no streak guilt. | luvia app review |
@@ -112,7 +113,7 @@ competitors named for the readers they suit.
 8. ✅ A4 Plan
 9. ✅ C3 Three good things, honestly
 10. ✅ D3 Why kindness helps you too
-11. B4 Noting
+11. ✅ B4 Noting
 12. A6 Why your WOOP didn't work
 
 B2/B3 first: they answer a real pain ("breathing doesn't help me") that the big apps do not
@@ -140,3 +141,21 @@ address, and they showcase the silent timer. A-series spokes next to deepen the 
 - U of T daily kindness study https://www.artsci.utoronto.ca/news/unlocking-happiness-new-psychology-research-reveals-one-daily-act-kindness-fights-loneliness
 - Kindness by Post evaluation https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8858806/
 - APA Monitor 2026 on kind acts https://www.apa.org/monitor/2026/07-08/volunteering-kind-acts
+
+### 2026 sources used in the November batch (prefer these over re-citing older work)
+- Kim, Gollwitzer & Oettingen 2026, JPSP, mental contrasting of a feared future https://doi.org/10.1037/pspa0000490
+- van Gelder et al. 2026, JMIR, future-self app/VR RCT https://doi.org/10.2196/84420
+- Kędra & Łaguna 2026, null online MCII trials https://doi.org/10.5114/cipp/225999
+- Shillington et al. 2026, values affirmation, minoritised STEM students https://doi.org/10.1016/j.actpsy.2026.106640
+- Alnajjar, Badea & Bender 2026, tailored self-affirmation, Syrian refugees https://doi.org/10.1111/bjso.70103
+- Tempchin et al. 2026, self-affirmation + alcohol messages meta-analysis (null) https://doi.org/10.1080/10826084.2026.2757150
+- Aikawa et al. 2026, self-affirmation and physician race (null for SA) https://doi.org/10.1037/hea0001639
+- Chio et al. 2026, self- and other-compassion meta-analysis https://doi.org/10.1111/bjop.70102
+- Maeda et al. 2026, audio LKM vs mindfulness vs control https://doi.org/10.1038/s41598-026-62472-9
+- Young et al. 2026, LKM vs PMR on pain https://doi.org/10.1371/journal.pone.0357888
+- Davydova et al. 2026, PNAS, affect labelling only in dominant language https://doi.org/10.1073/pnas.2603126123
+- Sun et al. 2026, Cerebral Cortex, labelling social pain https://doi.org/10.1093/cercor/bhag103
+- Zhou et al. 2026, implicit vs explicit emotion regulation meta-analysis https://doi.org/10.1093/oons/kvag013
+- Tebbe et al. 2026, American Psychologist, expressive writing RCT https://doi.org/10.1037/amp0001639
+- Neighbors et al. 2026, expressive writing and drinking RCT https://doi.org/10.1111/acer.70412
+- Suru 2026, brief gratitude writing RCT https://doi.org/10.3389/fpsyg.2026.1955454
